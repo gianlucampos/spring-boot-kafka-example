@@ -1,0 +1,10 @@
+{
+  "type": "record",
+  "name": "UserCreated",
+  "namespace": "com.example.avro",
+  "fields": [
+    { "name": "id", "type": "string" },
+    { "name": "name", "type": "string" },
+    { "name": "age", "type": ["null","int"], "default": null }
+  ]
+}

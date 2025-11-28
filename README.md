@@ -7,10 +7,11 @@ Permite testes rápidos de tópicos, mensagens e grupos de consumidores.
 
 ## 🚀 Tecnologias
 
-- Java 17 / Spring Boot 3.x
+- Java 21 / Spring Boot 3.3.4
 - Apache Kafka 7.x
 - Zookeeper 7.x
 - Kafdrop (interface web)
+- Avro Serializer 7.6.0
 - Docker & Docker Compose
 
 ---
@@ -18,7 +19,7 @@ Permite testes rápidos de tópicos, mensagens e grupos de consumidores.
 ## 🛠️ Pré-requisitos
 
 - Docker & Docker Compose instalados
-- Java 17+
+- Java 21
 - Maven (para rodar a aplicação local)
 - Browser para acessar o Kafdrop (`http://localhost:9000`)
 
